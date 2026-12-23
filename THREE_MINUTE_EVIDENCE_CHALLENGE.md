@@ -12,11 +12,13 @@ The current recorded MCP integration baseline is **23 passing tests locally**. D
 
 ## Run it
 
-Requirements: Python 3.10+, Git, and an environment able to install the project dependencies.
+**Source access note:** The BURHAN source repository is private. This public challenge repository contains the test guide, not a copy of the engine or its source code. You must already have authorized access to a local BURHAN checkout before running these tests. Do not expect the clone command for the private source repository to work without that access.
+
+Requirements: Python 3.10+, an authorized local BURHAN checkout, and an environment able to install the project dependencies.
+
+From the root of your authorized BURHAN checkout:
 
 ```bash
-git clone https://github.com/Emadkoso/BURHAN.git
-cd BURHAN
 python -m pip install -e .
 python -m pip install -e "integrations/burhan-mcp[dev]"
 ```
