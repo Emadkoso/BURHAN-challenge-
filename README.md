@@ -13,7 +13,7 @@ The challenge covers:
 
 ## Demo video
 
-The demonstration video has not yet been uploaded. Until the MP4 appears in this repository, use the written challenge above as the run guide.
+[Watch the demonstration video](assets/burhan_3min_challenge_demo.mp4).
 
 ## Requesting evaluation access
 
