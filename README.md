@@ -13,7 +13,7 @@ The challenge covers:
 
 ## Demo video
 
-The demonstration video will be added to this repository as a separate MP4 asset. Until it appears in the repository, use the written challenge above as the authoritative run guide.
+The demonstration video has not yet been uploaded. Until the MP4 appears in this repository, use the written challenge above as the run guide.
 
 ## Requesting evaluation access
 
